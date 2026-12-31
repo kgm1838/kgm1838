@@ -1,16 +1,15 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm kgm1838
 
-<!--
-**kgm1838/kgm1838** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mainly writing kgm1838; occasionally documenting what I learn.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Documentation and helper scripts.
+
+<img src="https://streak-stats.demolab.com?user=kgm1838&theme=nord_dark&hide_border=true" height="150" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kgm1838&theme=nord_dark" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=kgm1838&theme=nord_dark&no-frame=true&row=1&column=4" />
+
